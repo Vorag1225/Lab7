@@ -12,7 +12,7 @@ USER = {"name": "Ivan Ivanov", "age": 20, "male": True}
 
 def create_user():
     response = client.post(URL, json=USER)
-    assert response.status_code == 201
+    assert response.status_code == 201 #Вот тут ошибка была, но я её исправил!
     return response.json()
 
 
